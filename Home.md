@@ -1,1 +1,1 @@
-Welcome to the shelf wiki!
+Welcome to the wiki! Find relevant information about the software architecture and contribution instructions here.
